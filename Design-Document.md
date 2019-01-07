@@ -10,7 +10,9 @@ From there, I connected the power to the breadboard. I decided to power all port
 
 On the breadboard, I directed the power to the NeoPixel strip via a diode, to make sure that there wasn't power being traced back to the breadboard (and thus the raspberry pi) that could potentially destroy the circuit.
 
-The NeoPixel's Din and DGND wires were connected to the raspberry pi directly, but in theory the DGND strip could be connected to the breadboard.
+The NeoPixel's Din and DGND wires were connected to the raspberry pi directly but in theory, the DGND strip could be connected to the breadboard.
+
+One great thing about this design is that it can *absolutely* be scaled up to include more than one NeoPixel light strips, which is what different iterations will include.
 
 ### Network Diagram
 
